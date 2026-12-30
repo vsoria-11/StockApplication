@@ -1,0 +1,13 @@
+streamlit>=1.69
+yfinance>=1.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.4
+arch>=7.0
+plotly>=5.24
+onnxruntime>=1.18
+tokenizers>=0.19
+huggingface_hub>=0.24
+vaderSentiment>=3.3.2
